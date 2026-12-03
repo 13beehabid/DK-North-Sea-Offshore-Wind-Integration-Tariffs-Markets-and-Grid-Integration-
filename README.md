@@ -1,6 +1,6 @@
 # Who should pay to bring North Sea wind ashore?
 
-**Live tool:** https://13beehabid.github.io/Grid-Tariffs-and-Flexibility-Denmark/
+**Live tool:** https://13beehabid.github.io/DK-North-Sea-Offshore-Wind-Integration-Tariffs-Markets-and-Grid-Integration-/
 
 An interactive analysis of four options for allocating the cost of an offshore grid connection between electricity consumers, the wind farm and public support schemes. For a 3 GW North Sea connection, the minimum first phase of the planned North Sea energy island (DKK 4.4 bn HVDC cable), it compares the effect of each option on consumer tariffs, the wind farm's levelised cost and capture price, the support requirement, and curtailment. It uses hourly 2025 day-ahead prices and offshore wind output for West Denmark (DK1).
 
